@@ -11,36 +11,18 @@
 
 <body>
 
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.php">Início</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                <div class="navbar-nav">
-                    <a class="nav-link active" aria-current="page" href="#">Cardápio</a>
-                    <a class="nav-link active" aria-current="page" href="cadastroProduto.php">produto</a>
-                    <a class="nav-link active" aria-current="page" href="#">Feedback</a>
-                    <a class="nav-link active" aria-current="page" href="#">Contato</a>
-                
-                </div>
-            </div>
-        </div>
+    <nav style="text-align: center; margin-top: 15%; display: flex; flex-direction: column; align-items: center;">
+        <form action="principal.php">
+
+            <legend>Usuário:</legend><input type="text" name="usuario" id="">
+            <br><br>
+            <legend>Senha:</legend><input type="password" name="Senha" id="">
+
+            <br><br>
+
+            <button type="submit" class="btn btn-success">Acessar</button>
+        </form>
     </nav>
-
-
-
-    <nav style="text-align: center; margin-top: 15%;">
-        <h1>Feito! Navegue pelas abas. 😉</h1>
-        <br>
-        <p>Ninguém é santo como o Senhor;</p>
-  <p>não existe outro deus além dele,</p>
-  <p>e não há nenhum protetor como o nosso Deus.</p>
-<p>1 Samuel 2:2</p>
-    </nav>
-
-
 
 </body>
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>

@@ -1,14 +1,20 @@
-<?php 
+<?php
 
 include 'conexao.php';
 
-$nome = $_GET['nome'];
-$tipo = $_GET['tipo'];
-$preco = $_GET['preco'];
+$nome = $_GET['nome_cliente'];
+
+$hamburguer = $_GET['hamburguer'];
+
+$acompanhamento = $_GET['acompanhamento'];
+
+$bebida = $_GET['bebida'];
+
 $descricao = $_GET['descricao'];
 
-$sql = "insert into produto (nome, tipo, preco, descricao) values ('$nome', '$tipo', '$preco', '$descricao')";
-$conexao -> query($sql);
-header('Location: index.php');
+$sql = "INSERT INTO produto (nome, hamburguer, acompanhamento, bebida, descricao) VALUES ('$nome_cliente','$hamburguer', '$acompanhamento', '$bebida', '$descricao')";
+$conexao->query($sql);
+header('Location: principal.php');
 
-?> 
+?>
+
